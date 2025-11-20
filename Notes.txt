@@ -1,0 +1,32 @@
+Amazon Q Developer Getting started 
+
+1. How Amazon Q Developer works.
+2. What problems Amazon Q Developer solves.
+3. The benefits of Amazon Q Developer.
+4. Amazon Q Developer pricing.
+
+Amazon Q Developer is generative AI powered assistant. It helps you understand, build, extend and operate Amazon Web Services applications throughout the software development lifecycle.
+It use NLP to answwer questions on AWS architecture, best practices, documentation, and support, providing contextually relevant and actionable answers.
+
+Amazon Q Developer is accessible through multiple channels such as the AWS Management Console, where it can analyze and troubleshoot issues across services. In addition, it is available from:
+
+The AWS website
+AWS documentation pages
+The AWS mobile app
+IDEs with the Amazon Q extension
+The AWS Chatbot for Microsoft Teams and Slack
+Amazon CodeCatalyst
+
+Amazon Q Developer reduces the time spent on manual tasks, such as coding, testing, upgrading, troubleshooting, and optimizing your code. Amazon Q Developer is available wherever you need it: in your IDE, AWS console, terminal, or Slack. Amazon Q Developer is your developer companion. 
+
+Amazon Q Developer accelerates the software development lifecycle by boosting employee's productivity leading to lower cost to build an application.
+Amazon Q is currently available in two straightforward pricing plans: 
+
+Amazon Q Developer Free Tier
+Amazon Q Developer Pro Tier
+
+
+Amazon Q Architecture and use cases
+The technical concepts of Amazon Q Developer.
+Typical use cases for Amazon Q Developer.
+The requirments to implement Amazon Q Developer in a real-world scenario.
